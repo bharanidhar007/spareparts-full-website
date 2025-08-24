@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sample WXR export for SpareParts starter -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Spare Parts Demo</title>
+  <link>http://example.com</link>
+  <description>Demo export</description>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:author><wp:author_id>1</wp:author_id><wp:author_login>admin</wp:author_login></wp:author>
+  <!-- Pages -->
+  <item>
+    <title>Home</title>
+    <link>http://example.com/</link>
+    <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="true">http://example.com/</guid>
+    <description></description>
+    <content:encoded><![CDATA[Welcome to our spare parts company.]]></content:encoded>
+    <wp:post_type>page</wp:post_type>
+  </item>
+  <item>
+    <title>Contact Us</title>
+    <link>http://example.com/contact</link>
+    <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="true">http://example.com/contact</guid>
+    <content:encoded><![CDATA[Contact us at +91-XXXXXXXXXX]]></content:encoded>
+    <wp:post_type>page</wp:post_type>
+  </item>
+  <!-- Sample product -->
+  <item>
+    <title>Brake Pad Model X</title>
+    <link>http://example.com/spare-parts/brake-pad-model-x</link>
+    <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <guid isPermaLink="true">http://example.com/?post_type=spare_part&p=101</guid>
+    <description></description>
+    <content:encoded><![CDATA[High quality brake pad compatible with many models.]]></content:encoded>
+    <wp:post_type>spare_part</wp:post_type>
+    <wp:postmeta><wp:meta_key>sp_code</wp:meta_key><wp:meta_value>BPX-123</wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>sp_model</wp:meta_key><wp:meta_value>Model A, Model B</wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>sp_brand</wp:meta_key><wp:meta_value>BrakePro</wp:meta_value></wp:postmeta>
+  </item>
+</channel>
+</rss>
